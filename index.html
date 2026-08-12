@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Dev Portfolio | K. Ban</title>
+<meta name="description" content="生成AIを開発パートナーに制作した、LP・管理画面・ゲームなど幅広いジャンルのプロダクトをまとめたポートフォリオ。">
+<meta property="og:title" content="AI Dev Portfolio | K. Ban">
+<meta property="og:description" content="生成AIを開発パートナーに制作した、LP・管理画面・ゲームなど幅広いジャンルのプロダクトをまとめたポートフォリオ。">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header id="site-header">
+  <div class="logo">K. Ban <span>/ AI Dev</span></div>
+  <nav aria-label="メインナビゲーション">
+    <a href="#about">About</a>
+    <a href="#works">Works</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">AI-ASSISTED DEVELOPMENT PORTFOLIO</p>
+    <h1>AIと作る、<br>アイデアを形にする開発記録。</h1>
+    <p class="desc">Claude Codeなどの生成AIを開発パートナーに、LP・管理画面・ゲームまで幅広いジャンルのプロダクトを制作しています。</p>
+    <div class="hero-actions">
+      <a href="#works" class="btn btn-primary">作品を見る</a>
+      <a href="#contact" class="btn btn-secondary">お問い合わせ</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-head">
+    <span class="label">ABOUT</span>
+    <div class="divider"></div>
+    <h2 class="section-title">制作について</h2>
+  </div>
+  <p class="lead">企画からUI設計、実装までをAIとの対話を通じて進めるスタイルで開発しています。ジャンルを問わず、素早く形にして検証することを重視しています。</p>
+  <ul>
+    <li>Claude Code</li>
+    <li>HTML / CSS / JS</li>
+    <li>UI設計</li>
+    <li>プロトタイピング</li>
+  </ul>
+</section>
+
+<section id="works">
+  <div class="section-head">
+    <span class="label">WORKS</span>
+    <div class="divider"></div>
+    <h2 class="section-title">作品一覧</h2>
+  </div>
+
+  <div class="grid">
+
+    <div class="card" data-modal="m1">
+      <div class="thumb-wrap"><img src="Images/AISchool_Homepage.png" alt="LUMINA AI Academy トップページのスクリーンショット" loading="lazy"></div>
+      <div class="card-body">
+        <h3>LUMINA AI Academy</h3>
+        <p class="desc">社会人向けAIスクールのランディングページ。</p>
+        <div class="tags"><span class="tag">LP</span><span class="tag">HTML/CSS</span><span class="tag">UI設計</span></div>
+        <span class="more">詳細を見る →</span>
+      </div>
+    </div>
+
+    <div class="card" data-modal="m2">
+      <div class="thumb-wrap"><img src="Images/Admin.png" alt="LUMINA Admin Console 管理画面のスクリーンショット" loading="lazy"></div>
+      <div class="card-body">
+        <h3>LUMINA Admin Console</h3>
+        <p class="desc">問い合わせ〜承認フローを一元管理する運営者向けダッシュボード。</p>
+        <div class="tags"><span class="tag">管理画面</span><span class="tag">データ可視化</span></div>
+        <span class="more">詳細を見る →</span>
+      </div>
+    </div>
+
+    <div class="card" data-modal="m3">
+      <div class="thumb-wrap"><img src="Images/Shooting_Game.png" alt="Polarity Blaster タイトル画面のスクリーンショット" loading="lazy"></div>
+      <div class="card-body">
+        <h3>Polarity Blaster</h3>
+        <p class="desc">赤/青の極性を切り替えて戦う縦スクロールシューティングゲーム。</p>
+        <div class="tags"><span class="tag">ゲーム</span><span class="tag">JavaScript</span><span class="tag">インタラクション</span></div>
+        <span class="more">詳細を見る →</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer id="contact">
+  <a href="mailto:k_ban@sanko-inc.com">k_ban@sanko-inc.com</a> &nbsp;|&nbsp; © 2026 AI Dev Portfolio
+</footer>
+
+<!-- Modals -->
+<div class="modal-backdrop" id="modal-m1" role="dialog" aria-modal="true" aria-labelledby="modal-m1-title">
+  <div class="modal-inner">
+    <button class="modal-close" data-close aria-label="閉じる">×</button>
+    <div class="modal">
+      <img src="Images/AISchool_Homepage.png" alt="LUMINA AI Academy トップページのスクリーンショット">
+      <div class="modal-content">
+        <h3 id="modal-m1-title">LUMINA AI Academy</h3>
+        <div class="tags"><span class="tag">LP</span><span class="tag">HTML/CSS</span><span class="tag">UI設計</span></div>
+        <p>社会人向けAIスクールのLP。ダークトーンとオレンジのアクセントで訴求力のあるヒーローセクションを構成し、コース紹介・料金プラン・FAQまで一気通貫で設計。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="modal-m2" role="dialog" aria-modal="true" aria-labelledby="modal-m2-title">
+  <div class="modal-inner">
+    <button class="modal-close" data-close aria-label="閉じる">×</button>
+    <div class="modal">
+      <img src="Images/Admin.png" alt="LUMINA Admin Console 管理画面のスクリーンショット">
+      <div class="modal-content">
+        <h3 id="modal-m2-title">LUMINA Admin Console</h3>
+        <div class="tags"><span class="tag">管理画面</span><span class="tag">データ可視化</span></div>
+        <p>問い合わせ受付から受講開始までの状況を一目で把握できる管理画面。AIスコアによる3層(S/A/B)の優先度振り分けを可視化し、対応漏れを防ぐダッシュボードを実装。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="modal-m3" role="dialog" aria-modal="true" aria-labelledby="modal-m3-title">
+  <div class="modal-inner">
+    <button class="modal-close" data-close aria-label="閉じる">×</button>
+    <div class="modal">
+      <img src="Images/Shooting_Game.png" alt="Polarity Blaster タイトル画面のスクリーンショット">
+      <div class="modal-content">
+        <h3 id="modal-m3-title">Polarity Blaster</h3>
+        <div class="tags"><span class="tag">ゲーム</span><span class="tag">JavaScript</span><span class="tag">インタラクション</span></div>
+        <p>赤/青の極性切り替えが勝敗を分ける縦スクロールシューティング。同色弾の吸収によるオーバードライブ・ゲージ管理など、駆け引きのあるゲームメカニクスを実装。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
